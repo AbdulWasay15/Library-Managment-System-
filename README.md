@@ -4,7 +4,7 @@
 
 This project is a **menu-driven Library Inventory Management System** developed in Python. It allows users to manage a collection of books, including adding, borrowing, returning, and viewing available books.
 
-The system uses **file handling** to store data permanently, so all records are محفوظ even after closing the program.
+The system uses **file handling** to store data permanently, so all records are saved even after closing the program.
 
 
  🎯 Features
